@@ -4,9 +4,9 @@
   "description": "Example event indexer for Stellara smart contracts",
   "main": "index.ts",
   "scripts": {
-    "start": "ts-node index.ts",
-    "dev": "ts-node-dev --respawn index.ts",
-    "build": "tsc",
+    "start": "node init && ts-node index.ts",
+    "dev": "node init && ts-node-dev --respawn index.ts",
+    "build": "node init && tsc",
     "lint": "eslint . --ext .ts"
   },
   "dependencies": {
